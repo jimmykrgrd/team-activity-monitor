@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Prototype — Chat Screen</title>
+  <style>
+    body { font-family: Inter, system-ui, sans-serif; background: #020617; color: #f1f5f9; margin: 0; height: 100vh; display: flex; flex-direction: column; }
+    header { display: flex; justify-content: space-between; align-items: center; padding: 12px 16px; border-bottom: 1px solid #1e293b; background: rgba(15,23,42,0.9); }
+    .chip { display: inline-block; padding: 8px 14px; margin: 4px; border-radius: 999px; background: #1e293b; border: 1px solid #334155; font-size: 13px; }
+    main { flex: 1; padding: 24px; overflow: auto; }
+    .bubble-user { margin-left: auto; max-width: 75%; background: #4f46e5; padding: 12px 16px; border-radius: 16px; margin-bottom: 12px; width: fit-content; }
+    .bubble-bot { max-width: 75%; background: #1e293b; border: 1px solid #334155; padding: 12px 16px; border-radius: 16px; margin-bottom: 12px; }
+    footer { padding: 16px; border-top: 1px solid #1e293b; display: flex; gap: 8px; }
+    footer input { flex: 1; padding: 12px 16px; border-radius: 12px; border: 1px solid #334155; background: #1e293b; color: #fff; }
+    footer button { padding: 12px 20px; border-radius: 12px; border: none; background: #4f46e5; color: #fff; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <header>
+    <div><strong>Team Activity Monitor</strong><br><small style="color:#94a3b8">lead@company.com</small></div>
+    <div>
+      <button style="margin-right:8px;padding:6px 12px;border-radius:8px;border:1px solid #334155;background:transparent;color:#fff;">Verify integrations</button>
+      <button style="padding:6px 12px;border-radius:8px;border:1px solid #334155;background:transparent;color:#fff;">Sign out</button>
+    </div>
+  </header>
+  <main>
+    <p style="text-align:center;color:#94a3b8">Ask about teammates, Jira tickets, PRs, or commits.</p>
+    <div style="text-align:center;margin:16px 0;">
+      <span class="chip">What am I working on?</span>
+      <span class="chip">What is Kumar working on?</span>
+      <span class="chip">Show merged PRs last 30 days</span>
+    </div>
+    <div class="bubble-user">What is Ankush Patel working on?</div>
+    <div class="bubble-bot"><strong>Ankush Patel</strong> has 3 open Jira issues and 2 recent PRs in sympai-skinbot…</div>
+  </main>
+  <footer>
+    <input placeholder="What is Sarah working on?" />
+    <button>Send</button>
+  </footer>
+  <p style="text-align:center;color:#64748b;font-size:12px;padding:8px;">Hi-fi prototype — matches frontend/src/ChatPanel.jsx</p>
+</body>
+</html>

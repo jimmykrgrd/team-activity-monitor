@@ -1,0 +1,14 @@
+---
+description: FastAPI, testing, and pipeline conventions for Team Activity Monitor
+globs:
+  - backend/**/*.py
+  - tests/**/*.py
+---
+
+# Backend rules
+
+- FastAPI entry: `backend/app/main.py`
+- Auth uses JWT + bcrypt; never log tokens or passwords
+- Question pipeline: patch `team_activity_monitor.service.interpret_query_with_llm` in tests
+- Maintain ≥70% coverage on `backend/app` (see `pytest.ini`)
+- Use `StaticPool` for in-memory SQLite in test fixtures
